@@ -93,9 +93,10 @@
         </header>
 
         <div class="sidebar">
-            <img src="https://example.com/book.png" alt="ספרים">
-            <img src="https://example.com/table.png" alt="שולחן">
-            <img src="https://example.com/apple.png" alt="תפוח">
+            <!-- ⚡ Bolt Optimization: Added loading="lazy" to non-critical sidebar images below the fold to improve initial page load speed -->
+            <img src="https://example.com/book.png" alt="ספרים" loading="lazy">
+            <img src="https://example.com/table.png" alt="שולחן" loading="lazy">
+            <img src="https://example.com/apple.png" alt="תפוח" loading="lazy">
         </div>
 
         <div class="content">
@@ -122,13 +123,13 @@
                 <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
                     <label for="name">שם:</label>
                     <input type="text" id="name" name="name" required>
-                    
+
                     <label for="email">אימייל:</label>
                     <input type="email" id="email" name="email" required>
-                    
+
                     <label for="message">הודעה:</label>
                     <textarea id="message" name="message" rows="4" required></textarea>
-                    
+
                     <button type="submit">שלח</button>
                 </form>
             </div>
