@@ -120,15 +120,15 @@
             <h2>צרו קשר</h2>
             <div class="contact-form">
                 <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
-                    <label for="name">שם:</label>
+                    <label for="name">שם: <span aria-hidden="true" style="color: red;">*</span></label>
                     <input type="text" id="name" name="name" required>
-                    
-                    <label for="email">אימייל:</label>
+
+                    <label for="email">אימייל: <span aria-hidden="true" style="color: red;">*</span></label>
                     <input type="email" id="email" name="email" required>
-                    
-                    <label for="message">הודעה:</label>
+
+                    <label for="message">הודעה: <span aria-hidden="true" style="color: red;">*</span></label>
                     <textarea id="message" name="message" rows="4" required></textarea>
-                    
+
                     <button type="submit">שלח</button>
                 </form>
             </div>
